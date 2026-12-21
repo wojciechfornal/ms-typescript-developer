@@ -1,0 +1,8 @@
+[
+  { "id": "pay_1001", "method": "card", "currency": "USD", "amountMinor": 11000, "status": "captured", "metadata": { "channel": "web" } },
+  { "id": "pay_1002", "method": "wallet", "currency": "USD", "amountMinor": 5900, "status": "captured", "metadata": { "channel": "app" } },
+  { "id": "pay_1003", "method": "bank_transfer", "currency": "EUR", "amountMinor": 25000, "status": "captured", "metadata": {} },
+  { "id": "pay_1004", "method": "card", "currency": "GBP", "amountMinor": 7500, "status": "captured", "metadata": { "channel": "web" } },
+  { "id": "pay_1005", "method": "card", "currency": "USD", "amountMinor": 4200, "status": "refunded", "metadata": { "channel": "web" }, "note": "Refunded at the customer's request" },
+  { "id": "pay_1006", "method": "bank_transfer", "currency": "GBP", "amountMinor": 3100, "status": "failed", "metadata": {} }
+]

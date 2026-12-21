@@ -1,0 +1,1 @@
+{ "id": "pay_1007", "method": "wallet", "currency": "EUR", "amountMinor": 6400, "status": "captured", "metadata": { "channel": "app" } }
