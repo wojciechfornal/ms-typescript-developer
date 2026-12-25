@@ -1,0 +1,18 @@
+{
+  "name": "contoso-payments",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "npx tsc --noEmit -p .",
+    "coverage": "type-coverage --strict --detail --at-least 100"
+  },
+  "typeCoverage": {
+    "ignoreFiles": ["**/*before.ts", "**/*before.js", "**/*reference.ts", "**/*reference.js"]
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "type-coverage": "2.29.7",
+    "typescript": "6.0.3"
+  }
+}
