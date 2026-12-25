@@ -10,4 +10,4 @@ Modules consists of hands-on activities which are challenges.
 
 The goal of this challenge was to refactor raw JS to a an annotated TS so that `npm run check` does not report any errors. We are starting with 35+ compiler errors.
 
-Go to [Solution](Take_a_Payments_Module_to_Zero_Suppressions/README.md)
+Go to [Solution](take-a-payment-module-to-zero-suppresions/README.md)
