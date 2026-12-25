@@ -12,9 +12,9 @@ To check type coverage run `pnpm coverage`;
 
 ##### Success checklist
 
-- Has four literals in violations.ts that compiled against the original type
-- Has a restructured Subscription that makes all four fail to compile
-- Still compiles all three records in legitimate.ts
+- [x] Has four literals in violations.ts that compiled against the original type
+- [x] Has a restructured Subscription that makes all four fail to compile
+- [x] Still compiles all three records in legitimate.ts
 
 ##### Differences from the reference implementation
 
